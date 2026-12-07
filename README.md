@@ -2,4 +2,4 @@
 
 - [nocturne](https://nocturne.lol) (owner)
 
-discord: `letmelivethatfantasy`
+discord: `coveredinthecolors`
